@@ -1,0 +1,238 @@
+@import "tailwindcss";
+
+
+@theme {
+  --color-mint-500: oklch(0.72 0.11 178);
+  /* Colors */
+  --color-body: #FFF8EB;
+  --color-primary: #AF6900;
+  --color-primary_light: #F1962E;
+  --color-primary_dark: #7c4a00;
+  --color-secondary: #11313E;
+  --color-white: #F3F3F3;
+  --color-black: #201B18;
+  --color-wheat: #F5EBDA;
+  --color-cream: #D9D9D9;
+  --color-brown: #9E845C;
+  --color-brown-dark: #623D2A;
+  --color-brown-dark-2: #482817;
+
+  /* Font families */
+  --font-sans: 'LibreBaskerville', sans-serif;
+  --font-spectra: 'Spectral', sans-serif;
+
+  /* Font sizes */
+  --text-10: 10px;
+  --text-10--line-height: 14px;
+  --text-12: 12px;
+  --text-12--line-height: 16px;
+  --text-14: 14px;
+  --text-14--line-height: 18px;
+  --text-15: 15px;
+  --text-15--line-height: 19px;
+  --text-16: 16px;
+  --text-16--line-height: 20px;
+  --text-17: 17px;
+  --text-17--line-height: 21px;
+  --text-18: 18px;
+  --text-18--line-height: 22px;
+  --text-20: 20px;
+  --text-20--line-height: 26px;
+  --text-22: 22px;
+  --text-22--line-height: 28px;
+  --text-24: 24px;
+  --text-24--line-height: 28px;
+  --text-30: 30px;
+  --text-30--line-height: 34px;
+  --text-32: 32px;
+  --text-32--line-height: 36px;
+  --text-40: 40px;
+  --text-40--line-height: 44px;
+  --text-50: 50px;
+  --text-50--line-height: 54px;
+  --text-60: 60px;
+  --text-60--line-height: 64px;
+  --text-80: 80px;
+  --text-80--line-height: 84px;
+  --text-90: 90px;
+  --text-90--line-height: 94px;
+  --text-100: 100px;
+  --text-100--line-height: 104px;
+
+  /* Border radius */
+  --radius: 10px;
+}
+
+/* Container customization */
+@utility container {
+  margin-inline: auto;
+  width: 100%;
+  padding-inline: 1rem;
+
+  @media (width >= 640px) {
+    padding-inline: 2rem;
+  }
+  @media (width >= 768px) {
+    padding-inline: 1rem;
+  }
+  @media (width >= 1024px) {
+    padding-inline: 2rem;
+    max-width: 1290px;
+  }
+  @media (width >= 1280px) {
+    padding-inline: 2rem;
+    max-width: 1440px;
+  }
+}
+
+@font-face {
+  font-family: 'Spectral';
+  src: url('../public/fonts/Spectral-ExtraLightItalic.ttf') format('truetype');
+  font-weight: 200;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Spectral';
+  src: url('../public/fonts/Spectral-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Spectral';
+  src: url('../public/fonts/Spectral-LightItalic.ttf') format('truetype');
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Spectral';
+  src: url('../public/fonts/Spectral-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Spectral';
+  src: url('../public/fonts/Spectral-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Spectral';
+  src: url('../public/fonts/Spectral-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Spectral';
+  src: url('../public/fonts/Spectral-MediumItalic.ttf') format('truetype');
+  font-weight: 500;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Spectral';
+  src: url('../public/fonts/Spectral-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Spectral';
+  src: url('../public/fonts/Spectral-SemiBoldItalic.ttf') format('truetype');
+  font-weight: 600;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Spectral';
+  src: url('../public/fonts/Spectral-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Spectral';
+  src: url('../public/fonts/Spectral-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Spectral';
+  src: url('../public/fonts/Spectral-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Spectral';
+  src: url('../public/fonts/Spectral-ExtraBoldItalic.ttf') format('truetype');
+  font-weight: 800;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'LibreBaskerville';
+  src: url('../public/fonts/LibreBaskerville-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'LibreBaskerville';
+  src: url('../public/fonts/LibreBaskerville-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'LibreBaskerville';
+  src: url('../public/fonts/LibreBaskerville-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+.mySwiper .swiper-pagination-bullet-active {
+  background-color: var(--color-primary_dark) !important;
+}
+.mySwiper .swiper-pagination-bullet {
+  background-color: var(--color-primary_dark) !important;
+}
+
+.container-sm {
+  @apply max-w-[1200px] mx-auto md:px-5 px-3;
+}
+
+.btn-custom {
+  @apply inline-block w-fit rounded-md px-6 py-3 shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2;
+  font-size: var(--text-15);
+  line-height: var(--text-15--line-height);
+}
+
+p {
+  font-size: var(--text-15);
+  line-height: var(--text-15--line-height) !important;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(180deg);
+  }
+  50% {
+    transform: rotate(180deg);
+  }
+  75% {
+    transform: rotate(360deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.loader-spin {
+  animation: spin 4s infinite;
+}

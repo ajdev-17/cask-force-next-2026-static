@@ -1,0 +1,236 @@
+{
+  "seo": {
+    "title": "Cask Force - Barrel Repair and Sales Experts",
+    "description": "Cask Force, specialists in Cognac for the restoration and sale of barrels worldwide.",
+    "home": {
+      "title": "Cask Force - Barrel Restoration and Sales in Cognac",
+      "description": "Cask Force, experts in barrel refurbishment in Cognac, with 15 years of experience."
+    },
+    "teams": {
+      "title": "Cask Force - A team of experts in barrel restoration",
+      "description": "The Cask Force team in Cognac combines expertise and care for your barrels."
+    },
+    "services": {
+      "title": "Cask Force - Barrel Repair, Sales, and Delivery",
+      "description": "Comprehensive services in repair, purchase-resale, consulting, and logistics in Cognac."
+    },
+    "products": {
+      "title": "Cask Force - Used Products: Expertly Restored Barrels",
+      "description": "Barrels restored by Cask Force, ready for a new life. Guaranteed quality."
+    },
+    "realisations": {
+      "title": "Cask Force - Barrel Restoration Projects",
+      "description": "Discover Cask Force's latest projects in barrel restoration."
+    },
+    "mentions": {
+      "title": "Cask Force - Legal Notices and Privacy Policy",
+      "description": "Consult the legal notices of Cask Force, barrel restoration experts."
+    },
+    "contact": {
+      "title": "Cask Force - Contact Us for Barrel Restoration",
+      "description": "Contact Cask Force, specialists in barrel restoration in Cognac."
+    }
+  },
+  "common": {
+    "show-more": "Learn more",
+    "follow-us": "Follow us"
+  },
+  "homePage": {
+    "hero": {
+      "title": "CASK FORCE, a team of specialists at your service",
+      "description-1": "",
+      "description": "",
+      "subtitle": "Repair / Maintenance - Consulting / Expertise - Buying / Reselling - Delivery / Logistics",
+      "button": "Disover Cask Force"
+    },
+    "history": {
+      "title": "Our Story",
+      "description": "In 2024, we decided to pool our talents to embark on this adventure, each with at least 15 years of experience in cooperage. We are passionate about this profession, and despite difficult circumstances, we move forward. Our key values: professionalism, rigor, commitment, respect, and good humor!",
+      "subtitle": "Authentic craftsmanship serving tradition"
+    },
+    "seveso": {
+  "title": "SEVESO Directives",
+  "headTitle": "Operations on sensitive sites: recognized expertise",
+  "description-1": "At CaskForce, we operate on sites with <b>high regulatory requirements</b>, including <b>high-threshold SEVESO classified sites</b>, such as ORECO, a major player in <b>spirits logistics in Cognac</b>.",
+  "description-2": "This ability to work in <b>sensitive environments</b> demonstrates our <b>rigor</b>, our <b>mastery of safety standards</b>, and the trust placed in us by the <b>biggest names in the industry</b>.",
+  "description-3": "👉 A benchmark that showcases our <b>expertise, reliability</b>, and our commitment to meeting the <b>highest standards</b>."
+},
+    "services": {
+      "repair": {
+        "title": "Repair and Maintenance",
+        "img": "barrel",
+        "href": "/services"
+      },
+      "buySell": {
+        "title": "Buying and Selling",
+        "img": "glasse",
+        "href": "/services"
+      },
+      "delivery": {
+        "title": "Delivery and Logistics",
+        "img": "box",
+        "href": "/services"
+      },
+      "consulting": {
+        "title": "Consulting and Logistics",
+        "img": "grape",
+        "href": "/services"
+      }
+    },
+    "banner": {
+      "title": "Need Expertise?",
+      "subtitle": "A team ready to serve you",
+      "contact": "Contact us"
+    },
+    "products": {
+      "title": "Our Used Products",
+      "subtitle": "Our company gives new life to barrels, combining artisanal craftsmanship with modern expertise.",
+      "headtitle": "Authentic craftsmanship serving tradition",
+      "notFound": "No used products found"
+    },
+    "testimonials": {
+      "title-carousel": "What they think",
+      "1": {
+        "name": "Jules Frost",
+        "content": "I love Cask Force, it’s very clean, and the shelves are well-organized compared to others! I often go there for cleaning products and also for the weekly items, which are attractively priced. I highly recommend it!",
+        "date": "12/09/2024"
+      },
+      "2": {
+        "name": "Jules Frost",
+        "content": "I love Cask Force, it’s very clean, and the shelves are well-organized compared to others! I often go there for cleaning products and also for the weekly items, which are attractively priced. I highly recommend it!",
+        "date": "12/09/2024"
+      },
+      "3": {
+        "name": "Jules Frost",
+        "content": "I love Cask Force, it’s very clean, and the shelves are well-organized compared to others! I often go there for cleaning products and also for the weekly items, which are attractively priced. I highly recommend it!",
+        "date": "12/09/2024"
+      }
+    },
+    "realisations": {
+      "title": "Our Achievements",
+      "subtitle": "We give new life to barrels by combining traditional craftsmanship with modern techniques. Each project reflects our passion and commitment to providing quality products, ready for new adventures.",
+      "headtitle": "Authentic craftsmanship serving tradition",
+      "find": "Discover more",
+      "description": "Discover all our achievements and be inspired by our artisanal craftsmanship and passion for barrel restoration. Each project reflects our commitment to quality and excellence. Click below to explore all our creations.",
+      "notFound": "No realisations found"
+    },
+    "faqs": {
+      "headtitle": "Frequently asked questions",
+      "1": {
+        "question": "Does Cask Force operate internationally?",
+        "answer": "Yes, of course, depending on the needs and our availability."
+      },
+      "2": {
+        "question": "How can I contact Cask Force?",
+        "answer": "Via the contact form or by telephone on 06 20 45 50 49."
+      }
+    },
+    "partner": {
+      "title": "THEY TRUST US",
+      "subtitle": "We are proud to collaborate with renowned companies and organizations that share our values and vision. Discover our partners, who contribute to the success of our projects through their trust and support.",
+      "headtitle": "Our Partners"
+    },
+    "btn": {
+      "more": "See more"
+    }
+  },
+  "navigations": {
+    "home": {
+      "label": "Home",
+      "href": "/"
+    },
+    "teams": {
+      "label": "The Team",
+      "href": "/teams"
+    },
+    "services": {
+      "label": "Our Services",
+      "href": "/services"
+    },
+    "realisations": {
+      "label": "Our Achievements",
+      "href": "/achievements"
+    },
+    "products": {
+      "label": "Used products",
+      "href": "/products"
+    },
+    "contact": {
+      "label": "Contact Us",
+      "href": "/contact"
+    },
+    "mentions": {
+      "label": "Legal Notices",
+      "href": "/legal-notices"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "headtitle": "Authentic craftsmanship serving tradition",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "phone": "Phone",
+    "content": "Enter your message",
+    "option": "Optional",
+    "maxCharacter": "Maximum 500 words",
+    "send": "Send Message"
+  },
+  "teams": {
+    "sections": {
+      "team": {
+        "title": "A team of experts",
+        "subtitle": "Founded in 2024 with over 15 years of experience",
+        "content": "We are 3 former employees of Seguin Moreau cooperage, each an expert in their field:<br /><br />Jean-Baptiste Comoy: former director of Large Containers, 22 years of experience<br /><br /> Ludovic Soumagne: former head of Assembly / Finishing / On-Site After-Sales Service for Large Containers, 19 years of experience<br /><br /> Benjamin Gaudy: former head of the After-Sales Service for barrels, 15 years of experience.<br /><br /> We have known each other for several years and decided to join forces to create a small but efficient, supportive, and mobile team. Cask Force can meet all your needs for services related to barrels and large wooden containers."
+      },
+      "restauration": {
+        "title": "Expert in Restoration",
+        "subtitle": "Artisanal craftsmanship in the service of excellence",
+        "content": "Our expertise covers all aspects of cooperage and vat-making: manufacturing, repairing, and renovating barrels and large containers from 225 liters to 1,000 hl.<br/><br/>Depending on the job requirements, we reinforce the team with qualified crew members, like Thomas, for example.",
+        "legend": "Benjamin, Thomas, and Ludovic: ready for action!"
+      },
+      "banner": {
+        "title": "Need Expertise?",
+        "subtitle": "A team ready to serve you",
+        "contact": "Contact us"
+      },
+      "realisation": {
+        "title": "Our Achievements",
+        "subtitle": "We give new life to barrels by combining traditional craftsmanship with modern techniques. Each project reflects our passion and commitment to providing quality products, ready for new adventures.",
+        "headtitle": "Authentic craftsmanship serving tradition"
+      }
+    }
+  },
+  "services": {
+    "fix": {
+      "title": "Repair and Maintenance",
+      "subtitle": "Barrels & Large Containers",
+      "content": "Repairing barrels as well as large containers requires mastering all stages of their design and fabrication, being prepared to handle any situation and unforeseen events. Our expertise in cooperage and vat-making allows us to commit with full knowledge:<br /><br /> - If we determine that the work is worthwhile, we will commit to a result based on a clear and precise quote.<br /><br /> - However, if we believe the container is not repairable or that the cost of the service would be prohibitive relative to the product's value or not aligned with your expectations, we won’t hesitate to decline or suggest other alternatives.<br /><br />Our purpose is to provide high-quality services, respecting set deadlines, your expectations regarding finish and organoleptic properties, and also compliance with current regulations (safety, food safety, hygiene...)."
+    },
+    "buy": {
+      "title": "Buying / Selling Used Containers",
+      "subtitle": "Used Barrels and Large Containers",
+      "content": "Buying and reselling used containers offers valuable opportunities to extend their lifespan."
+    },
+    "advice": {
+      "title": "Consulting and Expertise",
+      "subtitle": "In Cooperage",
+      "content": "Our 56 years of combined expertise allow us to offer advice on all stages of your containers' life cycle: before purchase, maintenance, repair, replacement, and renovation. We are at your service to answer all your questions and support you in your projects."
+    },
+    "entretien": {
+      "title": "Maintenance Contracts and CSR Approach",
+      "subtitle": "Maintenance",
+      "content": "The proper conservation and regular maintenance of your casks and large containers are major assets to extend their lifespan and minimize liquid losses. It ensures an improvement in <u>your RSE-oriented quality of life</u> as well as the economic performance of your business! <br/>  <br/> To this end, we can offer you maintenance contracts for your casks and/or large containers, with 1, 2, or 3 visits per year for auditing, diagnostics, sealing, and repair. Please feel free to contact us for more information."
+    },
+    "banner": {
+      "title": "Need Expertise?",
+      "subtitle": "We are at your service to answer all your questions and support you in your projects.",
+      "btntitle": "Meet our team"
+    },
+    "realisation": {
+      "title": "Our Achievements",
+      "subtitle": "We give new life to barrels by combining traditional craftsmanship with modern techniques. Each project reflects our passion and commitment to providing quality products, ready for new adventures.",
+      "headtitle": "Authentic craftsmanship serving tradition"
+    }
+  }
+}

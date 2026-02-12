@@ -1,0 +1,237 @@
+{
+  "seo": {
+    "title": "Cask Force - Experts en réparation et vente de tonneaux",
+    "description": "Cask Force, spécialistes à Cognac de la restauration et vente de tonneaux dans le monde entier.",
+    "home": {
+      "title": "Cask Force - Restauration et Vente de Tonneaux à Cognac",
+      "description": "Cask Force, experts en remise en état de tonneaux à Cognac, avec 15 ans d'expérience."
+    },
+    "teams": {
+      "title": "Cask Force - Une équipe experte en restauration de tonneaux",
+      "description": "L'équipe de Cask Force, à Cognac, réunit expertise et bienveillance pour vos tonneaux."
+    },
+    "services": {
+      "title": "Cask Force - Réparation, Vente et Livraison de Tonneaux",
+      "description": "Services complets de réparation, achat-revente, conseil et logistique à Cognac."
+    },
+    "products": {
+      "title": "Cask Force - Occasions : Tonneaux restaurés avec expertise",
+      "description": "Tonneaux restaurés par Cask Force, prêts pour une nouvelle vie. Qualité garantie."
+    },
+    "realisations": {
+      "title": "Cask Force - Réalisations de restauration de tonneaux",
+      "description": "Découvrez les projets récents de Cask Force dans la restauration de tonneaux."
+    },
+    "mentions": {
+      "title": "Cask Force - Mentions légales et politique de confidentialité",
+      "description": "Consultez les mentions légales de Cask Force, experts en restauration de tonneaux."
+    },
+    "contact": {
+      "title": "Cask Force - Contactez-nous pour la restauration de tonneaux",
+      "description": "Contactez Cask Force, spécialistes de la restauration de tonneaux à Cognac."
+    }
+  },
+  "common": {
+    "show-more": "En savoir +",
+    "follow-us": "Suivez-nous"
+  },
+  "homePage": {
+    "hero": {
+      "title": "CASK FORCE, une équipe de spécialistes à votre service. ",
+      "description-1": "Pourquoi Cask Force ?  ",
+      "description": "CASK = Fut, tonneau ou foudre en anglais. Task Force = Dans le monde militaire, et notamment dans les forces spéciales, les task forces désignent des unités établies pour un objectif précis et qui réunit des hommes d'unités différentes. Le but de ces task forces est de créer des unités autonomes s'affranchissant des contraintes et lenteurs bureaucratiques.",
+      "subtitle": "Réparation / Entretien - Conseil / Expertise - Achat / Revente ",
+      "button": "Découvrez nos services"
+    },
+    "history": {
+      "title": "Notre histoire",
+      "description": "C'est en 2024 que nous décidons de mettre nos talents en commun pour nous lancer dans l'aventure, avec chacun un minimum de 15 ans d'expérience en tonnellerie. Ce métier nous passionne, et malgré la conjoncture difficile, nous allons de l'avant. Nos mots d'ordre : professionnalisme, rigueur, engagement, respect et bonne humeur !",
+      "subtitle": "Un savoir-faire authentique au service de la tradition"
+    },
+    "seveso":
+    {
+      "title": "Directives SEVESO",
+      "headTitle":"Intervention sur sites sensibles : une expertise reconnue",
+      "description-1": "Chez CaskForce, nous intervenons sur des sites à <b>haute exigence réglementaire</b>, notamment des <b>sites classés SEVESO seuil haut</b>, comme celui d’ORECO, acteur majeur de la logistique de <b>spiritueux à Cognac</b>.", 
+      "description-2": "Cette capacité à opérer dans des <b>environnements sensibles</b> atteste de notre <b>rigueur</b>, de notre <b>maîtrise des normes de sécurité</b>, et de la confiance que nous accordent les plus <b>grands noms du secteur</b>.", 
+      "description-3": "👉 Une référence qui illustre notre <b>savoir-faire, notre fiabilité</b>, et notre engagement à répondre aux <b>standards les plus élevés</b>."
+    },
+    "services": {
+      "repair": {
+        "title": "Réparation et Entretien",
+        "img": "tonneau",
+        "href": "/services"
+      },
+      "buySell": {
+        "title": "Achat revente",
+        "img": "glasse",
+        "href": "/services"
+      },
+      "delivery": {
+        "title": "Livraison et logistique",
+        "img": "box",
+        "href": "/services"
+      },
+      "consulting": {
+        "title": "Conseil et logistique",
+        "img": "grape",
+        "href": "/services"
+      }
+    },
+    "banner": {
+      "title": "Besoin d'une expertise ?",
+      "subtitle": "Une équipe prête à vous servir",
+      "contact": "Contactez-nous"
+    },
+    "products": {
+      "title": "Les occasions disponibles",
+      "subtitle": "Notre entreprise redonne vie aux tonneaux, en alliant savoir-faire artisanal et expertise moderne.",
+      "headtitle": "Un savoir-faire authentique au service de la tradition",
+      "notFound": "Aucun produit disponible"
+    },
+    "testimonials": {
+      "title-carousel": "Ce qu'ils en pensent",
+      "1": {
+        "name": "Jules Frost",
+        "content": "J’adore Cask Force, il est très propre, les rayons sont clairs comparés aux autres ! J’ai beaucoup y aller pour tout ce qui est produits d’entretien mais également pour les produits de la semaine, prix attractifs. Je recommande !",
+        "date": "12/09/2024"
+      },
+      "2": {
+        "name": "Jules Frost",
+        "content": "J’adore Cask Force, il est très propre, les rayons sont clairs comparés aux autres ! J’ai beaucoup y aller pour tout ce qui est produits d’entretien mais également pour les produits de la semaine, prix attractifs. Je recommande !",
+        "date": "12/09/2024"
+      },
+      "3": {
+        "name": "Jules Frost",
+        "content": "J’adore Cask Force, il est très propre, les rayons sont clairs comparés aux autres ! J’ai beaucoup y aller pour tout ce qui est produits d’entretien mais également pour les produits de la semaine, prix attractifs. Je recommande !",
+        "date": "12/09/2024"
+      }
+    },
+    "realisations": {
+      "title": "Nos Réalisations",
+      "subtitle": "Nous redonnons vie aux tonneaux en alliant l'artisanat traditionnel à des techniques modernes. Chaque réalisation reflète notre passion et notre engagement à offrir des produits de qualité, prêts à repartir pour de nouvelles aventures.",
+      "headtitle": "Un savoir-faire authentique au service de la tradition",
+      "find": "En découvrir +",
+      "description": "Découvrez l'ensemble de nos réalisations et laissez-vous inspirer par notre savoir-faire artisanal et notre passion pour la restauration de tonneaux. Chaque projet reflète notre engagement envers la qualité et l'excellence. Cliquez ci-dessous pour explorer toutes nos créations.",
+      "notFound": "Aucune realisation disponible"
+    },
+    "faqs": {
+      "headtitle": "Les questions fréquentes",
+      "1": {
+        "question": "Est-ce que Cask Force intervient à l'étranger ? ",
+        "answer": "Oui. Cask Force intervient à l'étranger en fonction de vos besoins et de notre disponibilité."
+      },
+      "2": {
+        "question": "Comment contacter Cask Force ?",
+        "answer": "Via le formulaire de contact ou par téléphone au 06 20 45 50 49."
+      }
+    },
+    "partner": {
+      "title": "ILS NOUS FONT CONFIANCE",
+      "subtitle": "Nous sommes fiers de collaborer avec des entreprises et des organisations de renom, qui partagent nos valeurs et notre vision. Découvrez nos partenaires, qui contribuent au succès de nos projets à travers leur confiance et leur soutien.",
+      "headtitle": "Nos partenaires"
+    },
+    "btn": {
+      "more": "Voir plus"
+    }
+  },
+  "navigations": {
+    "home": {
+      "label": "Accueil",
+      "href": "/"
+    },
+    "teams": {
+      "label": "L'équipe",
+      "href": "/notre-equipe"
+    },
+    "services": {
+      "label": "Nos services",
+      "href": "/nos-services"
+    },
+    "realisations": {
+      "label": "Nos realisations",
+      "href": "/nos-realisations"
+    },
+    "products": {
+      "label": "Nos occasions",
+      "href": "/nos-occasions"
+    },
+    "contact": {
+      "label": "Nous contacter",
+      "href": "/contact"
+    },
+    "mentions": {
+      "label": "Mentions legales",
+      "href": "/mentions-legales"
+    }
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "headtitle": "Un savoir-faire authentique au service de la tradition",
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "email": "Email",
+    "phone": "Téléphone",
+    "content": "Entrez votre message",
+    "option": "Optionnel",
+    "maxCharacter": "Maximum 500 mots",
+    "send": "Envoyer le message"
+  },
+  "teams": {
+    "sections": {
+      "team": {
+        "title": "Une équipe d'experts",
+        "subtitle": "Créer en 2024 avec plus de 15 ans d'expérience",
+        "content": "Nous sommes 3 anciens salariés de la tonnellerie Seguin Moreau, chacun expert dans son domaine :<br /><br />Jean-Baptiste Comoy: ex-directeur des Grands Contenants, 22 ans d'expérience<br /><br /> Ludovic Soumagne: ex-responsable Montage / Finition / SAV sur site pour les Grands Contenants, 19 ans d'expérience<br /><br /> Benjamin Gaudy: ex-responsable du Service Après Vente pour les fûts, 15 ans d'expérience.<br /><br /> Nous nous connaissons depuis plusieurs années et avons souhaité nous associer pour bâtir ensemble une équipe restreinte mais performante, solidaire et mobile. Cask Force peut ainsi répondre à tous vos besoins en termes de prestations de services pour fûts et grands contenants en bois."
+      },
+      "restauration": {
+        "title": "Expert dans la restauration",
+        "subtitle": "Un savoir-faire artisanal au service de l'excellence",
+        "content": "Notre expertise couvre tous les domaines de la tonnellerie et de la foudrerie : fabrication, réparation et rénovation de futs et de grands contenants de 225 litres à 1.000 hl </br> </br> En fonction des nécessités du travail, nous renforçons l’équipe avec des équipiers qualifiés, comme Thomas par exemple.",
+        "legend": "Benjamin, Thomas et Ludovic prêts à l’action !"
+      },
+      "banner": {
+        "title": "Besoin d'une expertise ?",
+        "subtitle": "Une équipe prête à vous servir",
+        "contact": "Contactez-nous"
+      },
+      "realisation": {
+        "title": "Nos Réalisations",
+        "subtitle": "Nous redonnons vie aux tonneaux en alliant l'artisanat traditionnel à des techniques modernes. Chaque réalisation reflète notre passion et notre engagement à offrir des produits de qualité, prêts à repartir pour de nouvelles aventures.",
+        "headtitle": "Un savoir-faire authentique au service de la tradition"
+      }
+    }
+  },
+  "services": {
+    "fix": {
+      "title": "Réparation et entretien",
+      "subtitle": "Fûts & Grands Contenants",
+      "content": "La réparation de futs comme de grands contenants implique de maitriser toutes les étapes de leur conception et de leur fabrication, en étant capable de faire face à toutes les situations et aux éventuels imprévus. Nos savoirs faires en matière de tonnellerie comme de foudrerie nous permettent de nous engager en connaissance de cause :<br /> <br /> - si nous jugeons que le travail à réaliser vaut la peine, nous nous engagerons sur un résultat sur la base d'un devis clair et précis.<br /> <br /> - Par contre si nous jugeons que le contenant n'est pas réparable ou que le cout de la prestation sera prohibitif au regard de la valeur du produit ou non en adéquation avec vos attentes, nous n'hésiterons pas à décliner ou à vous proposer d'autres alternatives.<br /> <br />Notre raison d'être est de proposer des prestations de qualité, respectueuses des délais fixés, de vos exigences en termes de finition et de propriétés organoleptiques mais aussi des règlementations en vigueur (sécurité, alimentarité, hygiène... )"
+    },
+    "buy": {
+      "title": "Achat / Revente de contenants d'occasion",
+      "subtitle": "Fûts et Grands Contenants d’occasion",
+      "content": " L’achat / Revente de contenants d’occasion constitue des opportunités intéressantes de prolonger leur durée de vie"
+    },
+    "advice": {
+      "title": "Conseils et expertise",
+      "subtitle": "En tonnellerie",
+      "content": "Nos 56 années d'expertise cumulées nous permettent de vous proposer des conseils sur toutes les étapes de la vie de vos contenants : avant l'achat, l'entretien, la réparation, le remplacement, la rénovation. Nous sommes à votre service pour répondre à toutes vos questions et vous accompagner dans vos projets."
+    },
+    "entretien": {
+      "title": "Contrats entretien et Démarche RSE",
+      "subtitle": "Maintenance",
+      "content": "La bonne conservation et l'entretien régulier de vos futs et grands contenants constituent des atouts majeurs pour prolonger leur durée de vie et limiter les pertes de liquide. C'est l'assurance d'améliorer votre <u>performance d'un point de vue RSE</u> tout comme la performance économique de votre entreprise ! <br/> <br/>Pour cela, nous pouvons vous proposer des <u>contrats d'entretien</u> de votre parc de futs et/ou de grands contenants, avec 1, 2 ou 3 visites par an pour audit / diagnostic / étanchage / réparation de votre parc. N’hésitez pas à nous consulter."
+    },
+    "banner": {
+      "title": "Besoin d'une expertise ?",
+      "subtitle": "Nous sommes à votre service pour répondre à toutes vos questions et vous accompagner dans vos projets.",
+      "btntitle": "Renconter notre équipe"
+    },
+    "realisation": {
+      "title": "Nos Réalisations",
+      "subtitle": "Nous redonnons vie aux tonneaux en alliant l'artisanat traditionnel à des techniques modernes. Chaque réalisation reflète notre passion et notre engagement à offrir des produits de qualité, prêts à repartir pour de nouvelles aventures.",
+      "headtitle": "Un savoir-faire authentique au service de la tradition"
+    }
+  }
+}
