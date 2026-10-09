@@ -7,6 +7,7 @@ export interface NavigationProps {
 export interface RealisationsGridProps {
   showDivider?: boolean
   showButton?: boolean
+  titleAs?: 'h1' | 'h2'
 }
 
 export interface MediaItem {
@@ -51,6 +52,7 @@ export interface SectionProps {
   img: { src: any; alt: string }
   anchor?: string
   legend?: string
+  titleAs?: 'h1' | 'h2'
 }
 
 export interface ButtonProps {
@@ -68,6 +70,7 @@ export interface SectionTitleProps {
   style?: 'primary' | 'secondary' | 'white'
   position?: 'left' | 'right' | 'center'
   size?: string
+  titleAs?: 'h1' | 'h2'
 }
 
 export interface CardProps extends React.HTMLAttributes<HTMLDivElement> {

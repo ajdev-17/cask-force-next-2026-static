@@ -1,30 +1,21 @@
 import { getLocale, getTranslations } from 'next-intl/server'
 import { v4 as uuidv4 } from 'uuid'
 import { Metadata } from 'next'
+import { buildMetadata, Locale, pagePaths } from '@/lib/seo'
 import { ProductCard } from '@/components/ProductCard'
 import { SectionTitle } from '@/components/ui/SectionTitle'
 import { getProducts } from '@/lib/data'
 
-export async function generateMetadata(params: any): Promise<Metadata> {
+export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations()
-  const locale = await getLocale()
-  const localeCanonical = locale == 'fr' ? '' : '/' + locale
-  return {
+  const locale = (await getLocale()) as Locale
+
+  return buildMetadata({
+    locale,
     title: t('seo.products.title'),
     description: t('seo.products.description'),
-    openGraph: {
-      title: t('seo.products.title'),
-      description: t('seo.products.description'),
-    },
-    alternates: {
-      canonical:
-        process.env.NEXT_PUBLIC_SITE_URL + localeCanonical + t('navigations.products.href'),
-      languages: {
-        fr: '/fr',
-        en: '/en',
-      },
-    },
-  }
+    paths: pagePaths('products'),
+  })
 }
 const Page = async () => {
   const t = await getTranslations('homePage')
@@ -40,6 +31,7 @@ const Page = async () => {
   return (
     <div className="pt-44 pb-10 container">
       <SectionTitle
+        titleAs="h1"
         headTitle={t('products.headtitle')}
         title={t('products.title')}
         content={t('products.subtitle')}

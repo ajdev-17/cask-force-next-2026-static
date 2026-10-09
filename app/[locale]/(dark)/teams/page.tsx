@@ -4,30 +4,21 @@ import Separator from '@/components/Separator'
 import BannerImage from '@/components/ui/BannerImage'
 import { getLocale, getTranslations } from 'next-intl/server'
 import { Metadata } from 'next'
+import { buildMetadata, Locale, pagePaths } from '@/lib/seo'
 import img1 from '@/public/img/team-3.png'
 import img2 from '@/public/img/team-4.jpg'
 import { SevesoSection } from '@/components/SevesoSection'
 
-export async function generateMetadata(params: any): Promise<Metadata> {
+export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations()
-  const locale = await getLocale()
-  const localeCanonical = locale == 'fr' ? '' : '/' + locale
+  const locale = (await getLocale()) as Locale
 
-  return {
+  return buildMetadata({
+    locale,
     title: t('seo.teams.title'),
     description: t('seo.teams.description'),
-    openGraph: {
-      title: t('seo.teams.title'),
-      description: t('seo.teams.description'),
-    },
-    alternates: {
-      canonical: process.env.NEXT_PUBLIC_SITE_URL + localeCanonical + t('navigations.teams.href'),
-      languages: {
-        fr: '/fr',
-        en: '/en',
-      },
-    },
-  }
+    paths: pagePaths('teams'),
+  })
 }
 
 const Page = async () => {
@@ -60,6 +51,7 @@ const Page = async () => {
       <div className="flex flex-col lg:gap-20 gap-10">
         <SectionImgText
           imagePos={'left'}
+          titleAs="h1"
           title={infos.teams.title}
           subtitle={infos.teams.subtitle}
           content={infos.teams.content}

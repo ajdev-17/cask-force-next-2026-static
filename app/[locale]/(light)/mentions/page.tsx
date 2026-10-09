@@ -3,36 +3,28 @@ import mentionHeaderImg from '@/public/img/mention_legal.png'
 import Image from 'next/image'
 import { getLocale, getTranslations } from 'next-intl/server'
 import { Metadata } from 'next'
+import { buildMetadata, Locale, pagePaths } from '@/lib/seo'
 
-export async function generateMetadata(params: any): Promise<Metadata> {
+export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations()
-  const locale = await getLocale()
-  const localeCanonical = locale == 'fr' ? '' : '/' + locale
-  return {
+  const locale = (await getLocale()) as Locale
+
+  return buildMetadata({
+    locale,
     title: t('seo.mentions.title'),
     description: t('seo.mentions.description'),
-    openGraph: {
-      title: t('seo.mentions.title'),
-      description: t('seo.mentions.description'),
-    },
-    alternates: {
-      canonical:
-        process.env.NEXT_PUBLIC_SITE_URL + localeCanonical + t('navigations.mentions.href'),
-      languages: {
-        fr: '/fr',
-        en: '/en',
-      },
-    },
-  }
+    paths: pagePaths('mentions'),
+  })
 }
 
 const Page: React.FC = async () => {
   return (
     <div>
       <div className="w-full lg:h-[400px] h-[250px] relative">
-        <Image src={mentionHeaderImg} alt="bois" className="w-full h-full object-cover absolute " />
+        <Image src={mentionHeaderImg} alt="" className="w-full h-full object-cover absolute " />
         <div className="md:pt-32 lg:pt-52 pt-32 relative z-10 container">
           <SectionTitle
+            titleAs="h1"
             title="Mentions Légales"
             style="white"
             headTitle="En savoir plus sur les mentions legales"

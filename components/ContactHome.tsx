@@ -11,7 +11,7 @@ export default function ContactHome() {
     <div className="relative flex justify-center ">
       <Image
         src={backgroundContact}
-        alt="image barrel"
+        alt=""
         className="w-full md:flex hidden h-[730px] rounded object-cover absolute  top-0 left-0"
       />
       <div className="lg:w-[50vw] md:mt-[200px] relative z-10 bg-wheat md:rounded flex-col md:p-14 p-4 justify-center items-center">

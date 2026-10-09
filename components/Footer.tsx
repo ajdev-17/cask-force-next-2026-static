@@ -24,7 +24,7 @@ export const Footer = () => {
       <div className=" grid lg:grid-cols-4 md:grid-cols-2 items-center container">
         <Image
           src="/img/logo-dark.png"
-          alt="logo"
+          alt="Cask Force"
           width={500}
           height={500}
           className="h-full max-h-[300px] lg:max-h-[500px] w-full object-contain"

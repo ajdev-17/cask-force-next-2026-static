@@ -11,7 +11,7 @@ export const Herobanner = () => {
   return (
     <div className="relative lg:pt-62.5 md:pt-[260px] pt-[180px] lg:pb-32 pb-20">
       <Image
-        alt="Hero Banner"
+        alt={t('hero.title')}
         loading="eager"
         src={hero_banner}
         priority

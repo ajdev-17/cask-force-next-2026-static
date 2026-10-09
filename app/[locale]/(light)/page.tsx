@@ -2,6 +2,7 @@ import backgroundBanner from '@/public/img/bg-1.png'
 import { useTranslations } from 'next-intl'
 import { getLocale, getTranslations } from 'next-intl/server'
 import { Metadata } from 'next'
+import { buildMetadata, Locale, pagePaths } from '@/lib/seo'
 import { Herobanner } from '@/components/HeroBanner'
 import { History } from '@/components/History'
 import ServicesGrid from '@/components/ServicesGrid'
@@ -13,26 +14,16 @@ import ContactHome from '@/components/ContactHome'
 import Faq from '@/components/Faq'
 import { SevesoSection } from '@/components/SevesoSection'
 
-export async function generateMetadata(params: any): Promise<Metadata> {
+export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations()
-  const locale = await getLocale()
-  const localeCanonical = locale == 'fr' ? '' : '/' + locale
+  const locale = (await getLocale()) as Locale
 
-  return {
+  return buildMetadata({
+    locale,
     title: t('seo.home.title'),
     description: t('seo.home.description'),
-    openGraph: {
-      title: t('seo.home.title'),
-      description: t('seo.home.description'),
-    },
-    alternates: {
-      canonical: process.env.NEXT_PUBLIC_SITE_URL + localeCanonical,
-      languages: {
-        fr: '/fr',
-        en: '/en',
-      },
-    },
-  }
+    paths: pagePaths('home'),
+  })
 }
 
 const Page: React.FC = () => {

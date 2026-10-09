@@ -1,35 +1,25 @@
 import RealisationsGrid from '@/components/RealisationsGrid'
 import { getLocale, getTranslations } from 'next-intl/server'
 import { Metadata } from 'next'
+import { buildMetadata, Locale, pagePaths } from '@/lib/seo'
 
-export async function generateMetadata(params: any): Promise<Metadata> {
+export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations()
-  const locale = await getLocale()
-  const localeCanonical = locale == 'fr' ? '' : '/' + locale
+  const locale = (await getLocale()) as Locale
 
-  return {
+  return buildMetadata({
+    locale,
     title: t('seo.realisations.title'),
     description: t('seo.realisations.description'),
-    openGraph: {
-      title: t('seo.realisations.title'),
-      description: t('seo.realisations.description'),
-    },
-    alternates: {
-      canonical:
-        process.env.NEXT_PUBLIC_SITE_URL + localeCanonical + t('navigations.realisations.href'),
-      languages: {
-        fr: '/fr',
-        en: '/en',
-      },
-    },
-  }
+    paths: pagePaths('realisations'),
+  })
 }
 
 const Page = async () => {
   const t = await getTranslations('homePage')
   return (
     <div className="pt-[100px] container">
-      <RealisationsGrid />
+      <RealisationsGrid titleAs="h1" />
     </div>
   )
 }

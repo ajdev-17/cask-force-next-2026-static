@@ -38,5 +38,13 @@
     "created_at": "2025-09-11 14:47:33.989+00",
     "description_html": null,
     "media_secondary_id": 86
+  },
+  {
+    "id": 19,
+    "media_id": 87,
+    "updated_at": "2026-10-09 09:00:00.000+00",
+    "created_at": "2026-10-09 09:00:00.000+00",
+    "description_html": null,
+    "media_secondary_id": 88
   }
 ]

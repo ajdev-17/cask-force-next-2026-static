@@ -37,7 +37,7 @@ export const SevesoSection: React.FC = () => {
       {/* <div className="relative lg:-right-10  flex items-start justify-center">
         <Image
           src={HistoryImg}
-          alt="team image cask force"
+          alt="L'équipe Cask Force à Cognac"
           className="md:h-[500px] h-full  object-contain w-[1000px]"
         />
       </div> */}

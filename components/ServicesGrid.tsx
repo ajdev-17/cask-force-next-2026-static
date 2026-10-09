@@ -48,7 +48,7 @@ const ServicesGrid = () => {
             <span className={'uppercase !text-primary text-18'}>{t('common.show-more')}</span>
           </div>
           <div className=" md:h-[180px] h-[160px] flex w-full justify-end  ">
-            <Image className="w-full h-full object-contain" src={service.img} alt="image barrel" />
+            <Image className="w-full h-full object-contain" src={service.img} alt={service.title} />
           </div>
         </Link>
       ))}

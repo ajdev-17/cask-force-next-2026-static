@@ -7,6 +7,7 @@ export const SectionTitle: React.FC<SectionTitleProps> = (params) => {
   const style = params.style || 'secondary'
   const position = params.position || 'center'
   const size = params.size || 'lg:text-60 md:text-40 text-30'
+  const TitleTag = params.titleAs || 'h2'
 
   const titleClassName = () => {
     switch (style) {
@@ -47,9 +48,11 @@ export const SectionTitle: React.FC<SectionTitleProps> = (params) => {
 
   return (
     <div className={`flex flex-col gap-2 ${positionClassName()}`}>
-      <h3 className={`text-18 md:w-2/3 w-full italic font-regular font-spectra ${headTitleClassName()}`}>{headTitle}</h3>
-      <h2 className={`uppercase font-bold hyphens-auto w-full ${titleClassName()} ${size}`} >{title}</h2>
-      <p className={`text-15 text-black/70 md:max-w-[50%] w-full `}>{content}</p>
+      {headTitle && (
+        <p className={`text-18 md:w-2/3 w-full italic font-regular font-spectra ${headTitleClassName()}`}>{headTitle}</p>
+      )}
+      <TitleTag className={`uppercase font-bold hyphens-auto w-full ${titleClassName()} ${size}`} >{title}</TitleTag>
+      {content && <p className={`text-15 text-black/70 md:max-w-[50%] w-full `}>{content}</p>}
     </div>
   )
 }

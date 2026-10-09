@@ -38,6 +38,7 @@ export function getProducts(locale: 'fr' | 'en') {
         quantity: product.quantity,
         price: product.price,
         createdAt: product.created_at,
+        updatedAt: product.updated_at,
         media: media
           ? { id: media.id, url: media.url, alt: media.alt, width: media.width, height: media.height, filename: media.filename }
           : { id: 0, url: '', alt: '', width: null, height: null, filename: '' },
@@ -69,6 +70,7 @@ export function getRealisations(locale: 'fr' | 'en') {
         slugify: localeData.slugify,
         description: localeData.description,
         createdAt: realisation.created_at,
+        updatedAt: realisation.updated_at,
         media: media
           ? { id: media.id, url: media.url, alt: media.alt, width: media.width, height: media.height, filename: media.filename }
           : { id: 0, url: '', alt: '', width: null, height: null, filename: '' },
@@ -86,4 +88,19 @@ export function getProductBySlug(locale: 'fr' | 'en', slug: string) {
 
 export function getRealisationBySlug(locale: 'fr' | 'en', slug: string) {
   return getRealisations(locale).find((r) => r.slugify === slug) || null
+}
+
+// Slug de chaque langue pour un même élément (pour hreflang et le sitemap)
+function getSlugsByParentId(localesData: any[], parentId: number): Record<'fr' | 'en', string | undefined> {
+  const find = (locale: 'fr' | 'en') =>
+    localesData.find((l) => l._parent_id === parentId && l._locale === locale)?.slugify
+  return { fr: find('fr'), en: find('en') }
+}
+
+export function getProductSlugs(id: number) {
+  return getSlugsByParentId(productsLocalesData as any[], id)
+}
+
+export function getRealisationSlugs(id: number) {
+  return getSlugsByParentId(realisationsLocalesData as any[], id)
 }

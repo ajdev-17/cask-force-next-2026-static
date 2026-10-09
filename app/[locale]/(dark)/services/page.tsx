@@ -2,33 +2,23 @@ import { SectionImgText } from '@/components/SectionImgText'
 import Separator from '@/components/Separator'
 import { getLocale, getTranslations } from 'next-intl/server'
 import { Metadata } from 'next'
+import { buildMetadata, Locale, pagePaths } from '@/lib/seo'
 
 import img1 from '@/public/img/reparationTonneau.png'
 import img2 from '@/public/img/vente.jpeg'
 import img3 from '@/public/img/advice.png'
 import img4 from '@/public/img/entretient.jpeg'
 
-export async function generateMetadata(params: any): Promise<Metadata> {
+export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations()
-  const locale = await getLocale()
-  const localeCanonical = locale == 'fr' ? '' : '/' + locale
+  const locale = (await getLocale()) as Locale
 
-  return {
+  return buildMetadata({
+    locale,
     title: t('seo.services.title'),
     description: t('seo.services.description'),
-    openGraph: {
-      title: t('seo.services.title'),
-      description: t('seo.services.description'),
-    },
-    alternates: {
-      canonical:
-        process.env.NEXT_PUBLIC_SITE_URL + localeCanonical + t('navigations.services.href'),
-      languages: {
-        fr: '/fr',
-        en: '/en',
-      },
-    },
-  }
+    paths: pagePaths('services'),
+  })
 }
 
 const Page = async () => {
@@ -78,6 +68,7 @@ const Page = async () => {
       <div className="flex flex-col gap-10">
         <SectionImgText
           anchor="repair"
+          titleAs="h1"
           imagePos={'left'}
           title={services.reparation.title}
           subtitle={services.reparation.subtitle}

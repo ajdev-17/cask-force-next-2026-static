@@ -32,6 +32,7 @@ const RealisationsGrid: React.FC<RealisationsGridProps> = async (props) => {
     <div className="lg:py-20 py-10 container-sm">
       <SectionTitle
         position="center"
+        titleAs={props?.titleAs}
         headTitle={t('realisations.headtitle')}
         title={t('realisations.title')}
         content={t('realisations.subtitle')}

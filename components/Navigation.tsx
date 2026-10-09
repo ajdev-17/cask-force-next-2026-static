@@ -132,7 +132,7 @@ export const Navigation = (props: NavigationProps) => {
           <div className="flex items-center justify-between">
             <Link href="/" className="-m-1.5 p-1.5">
               <span className="sr-only">Cask Force</span>
-              <Image width={100} height={100} alt="" src={logoLight} className="h-full w-auto" />
+              <Image width={100} height={100} alt="Cask Force" src={logoLight} className="h-full w-auto" />
             </Link>
             <button
               type="button"
