@@ -1,13 +1,13 @@
 import { PageParamsProps } from '@/next-types'
 import { TabGroup, TabPanel, TabPanels } from '@headlessui/react'
 import ImageGallery from '@/components/ImageGallery'
-import { notFound } from 'next/navigation'
+import { permanentRedirect } from 'next/navigation'
 import { getLocale, getTranslations } from 'next-intl/server'
 import { Metadata } from 'next'
 import { CustomButton } from '@/components/ui/Button'
 import SwiperProductsData from '@/components/SwiperProductsData'
 import logoImage from '@/public/img/logo.png'
-import { getProductBySlug, getProductSlugs } from '@/lib/data'
+import { getProductBySlug, getProductSlugs, findProductSlugs } from '@/lib/data'
 import { breadcrumbJsonLd, buildMetadata, Locale, pagePaths } from '@/lib/seo'
 import JsonLd from '@/components/JsonLd'
 
@@ -38,7 +38,12 @@ const Page: React.FC<PageParamsProps> = async ({ params }) => {
     locale === 'fr' || locale === 'en' ? locale : 'fr'
 
   const product = getProductBySlug(validLocale, slug)
-  if (!product) return notFound()
+  if (!product) {
+    // Slug de l'autre langue → fiche traduite ; fiche supprimée (ex. occasion vendue) → liste
+    const slugs = findProductSlugs(slug)
+    const target = slugs?.[validLocale] ? pagePaths('products', slugs)[validLocale] : pagePaths('products')[validLocale]
+    permanentRedirect(target!)
+  }
   const tNav = await getTranslations('navigations')
   const breadcrumb = breadcrumbJsonLd([
     { name: tNav('home.label'), path: pagePaths('home')[validLocale]! },

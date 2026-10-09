@@ -27,7 +27,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { page: 'services', priority: 0.8, changeFrequency: 'monthly' },
     { page: 'teams', priority: 0.6, changeFrequency: 'monthly' },
     { page: 'contact', priority: 0.7, changeFrequency: 'yearly' },
-    { page: 'mentions', priority: 0.1, changeFrequency: 'yearly' },
   ]
 
   const products = getProducts('fr').flatMap((product) =>

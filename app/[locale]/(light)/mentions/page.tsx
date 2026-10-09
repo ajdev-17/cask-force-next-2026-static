@@ -14,6 +14,8 @@ export async function generateMetadata(): Promise<Metadata> {
     title: t('seo.mentions.title'),
     description: t('seo.mentions.description'),
     paths: pagePaths('mentions'),
+    // Page légale sans intérêt pour la recherche (et texte uniquement en français)
+    noIndex: true,
   })
 }
 

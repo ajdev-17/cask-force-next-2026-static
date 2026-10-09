@@ -60,22 +60,22 @@
       "repair": {
         "title": "Réparation et Entretien",
         "img": "tonneau",
-        "href": "/services"
+        "href": "/nos-services"
       },
       "buySell": {
         "title": "Achat revente",
         "img": "glasse",
-        "href": "/services"
+        "href": "/nos-services"
       },
       "delivery": {
         "title": "Livraison et logistique",
         "img": "box",
-        "href": "/services"
+        "href": "/nos-services"
       },
       "consulting": {
         "title": "Conseil et logistique",
         "img": "grape",
-        "href": "/services"
+        "href": "/nos-services"
       }
     },
     "banner": {

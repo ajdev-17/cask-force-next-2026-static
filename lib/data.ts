@@ -104,3 +104,17 @@ export function getProductSlugs(id: number) {
 export function getRealisationSlugs(id: number) {
   return getSlugsByParentId(realisationsLocalesData as any[], id)
 }
+
+// Retrouve les slugs FR/EN d'une fiche à partir d'un slug de n'importe quelle langue
+function findSlugsBySlug(localesData: any[], slug: string) {
+  const match = localesData.find((l) => l.slugify === slug)
+  return match ? getSlugsByParentId(localesData, match._parent_id) : null
+}
+
+export function findProductSlugs(slug: string) {
+  return findSlugsBySlug(productsLocalesData as any[], slug)
+}
+
+export function findRealisationSlugs(slug: string) {
+  return findSlugsBySlug(realisationsLocalesData as any[], slug)
+}

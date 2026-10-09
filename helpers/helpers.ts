@@ -1,5 +1,7 @@
 import frMessages from '@/messages/fr.json'
 import enMessages from '@/messages/en.json'
+import productsLocales from '@/bdd/products_locales.json'
+import realisationsLocales from '@/bdd/realisations_locales.json'
 
 type Navigations = Record<string, { label: string; href: string }>
 
@@ -57,12 +59,32 @@ export function getTranslatedPath(
   if (mappedPath) {
     // Pour les pages de détail, conserver le slug
     if (currentPath !== cleanPath) {
-      const slug = currentPath.split('/').pop()
-      return `${mappedPath}/${slug}`
+      const slug = currentPath.split('/').pop() || ''
+      const isProduct = cleanPath === '/nos-occasions' || cleanPath === '/products'
+      const translatedSlug = translateSlug(isProduct ? productsLocales : realisationsLocales, slug, targetLocale)
+      // Pas de traduction : on renvoie vers la liste plutôt que vers une URL inexistante
+      return translatedSlug ? `${mappedPath}/${translatedSlug}` : mappedPath
     }
     return mappedPath
   }
 
   // Si pas de correspondance trouvée, retourner la page d'accueil
   return '/'
+}
+
+// Slug de la même fiche dans la langue cible (les slugs diffèrent entre FR et EN)
+function translateSlug(
+  localesData: { _parent_id: number; _locale: string; slugify: string }[],
+  slug: string,
+  targetLocale: 'fr' | 'en'
+): string | undefined {
+  const current = localesData.find((l) => l.slugify === slug)
+  if (!current) return undefined
+  return localesData.find((l) => l._parent_id === current._parent_id && l._locale === targetLocale)?.slugify
+}
+
+// URL finale (le français est sans préfixe) : évite de passer par une redirection /fr/...
+export function withLocalePrefix(path: string, locale: 'fr' | 'en'): string {
+  if (locale === 'fr') return path
+  return '/en' + (path === '/' ? '' : path)
 }

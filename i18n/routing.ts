@@ -8,5 +8,9 @@ export const routing = defineRouting({
   defaultLocale: 'fr',
 
   // French URLs without /fr prefix, only /en for English
-  localePrefix: 'as-needed'
+  localePrefix: 'as-needed',
+
+  // Pas de redirection automatique selon le navigateur ou le cookie : l'URL seule
+  // détermine la langue (sinon un navigateur anglais sur /nos-occasions partait en 404)
+  localeDetection: false
 });

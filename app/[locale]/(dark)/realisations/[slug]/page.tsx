@@ -1,12 +1,12 @@
 import { SectionTitle } from '@/components/ui/SectionTitle'
 import ImageGallery from '@/components/ImageGallery'
 import { PageParamsProps } from '@/next-types'
-import { notFound } from 'next/navigation'
+import { permanentRedirect } from 'next/navigation'
 import { getLocale, getTranslations } from 'next-intl/server'
 import logoImage from '@/public/img/logo.png'
 import { Metadata } from 'next'
 import SwiperRealisationsData from '@/components/SwiperRealisationsData'
-import { getRealisationBySlug, getRealisationSlugs } from '@/lib/data'
+import { getRealisationBySlug, getRealisationSlugs, findRealisationSlugs } from '@/lib/data'
 import { breadcrumbJsonLd, buildMetadata, Locale, pagePaths } from '@/lib/seo'
 import JsonLd from '@/components/JsonLd'
 
@@ -36,7 +36,12 @@ const Page: React.FC<PageParamsProps> = async ({ params }) => {
   const t = await getTranslations()
 
   const realisation = getRealisationBySlug(validLocale, slug)
-  if (!realisation) return notFound()
+  if (!realisation) {
+    // Slug de l'autre langue → fiche traduite ; fiche supprimée (ex. occasion vendue) → liste
+    const slugs = findRealisationSlugs(slug)
+    const target = slugs?.[validLocale] ? pagePaths('realisations', slugs)[validLocale] : pagePaths('realisations')[validLocale]
+    permanentRedirect(target!)
+  }
   const tNav = await getTranslations('navigations')
   const breadcrumb = breadcrumbJsonLd([
     { name: tNav('home.label'), path: pagePaths('home')[validLocale]! },

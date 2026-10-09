@@ -3,8 +3,9 @@ import { useLocale } from 'next-intl'
 import Image from 'next/image'
 import arrowDropDownWhite from '@/public/img/svg/arrow-drop-down-white.svg'
 import arrowDropDown from '@/public/img/svg/arrow-drop-down.svg'
-import { usePathname, Link } from '@/i18n/navigation'
-import { getTranslatedPath } from '@/helpers/helpers'
+import Link from 'next/link'
+import { usePathname } from '@/i18n/navigation'
+import { getTranslatedPath, withLocalePrefix } from '@/helpers/helpers'
 
 interface LanguageSelectorProps {
   style?: any
@@ -78,8 +79,7 @@ export const LanguageSelector: React.FC<LanguageSelectorProps> = ({ style }) => 
           return (
             <Link
               key={locale.code}
-              href={translatedPath}
-              locale={locale.code}
+              href={withLocalePrefix(translatedPath, locale.code as 'fr' | 'en')}
               className={
                 `cursor-pointer font-dm-sans-36 hover:font-semibold text-lg text-black block ` +
                 (isActive ? ' text-primary' : '')

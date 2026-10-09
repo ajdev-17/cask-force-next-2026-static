@@ -1,7 +1,8 @@
 'use client'
 import { useLocale } from 'next-intl'
-import { usePathname, Link } from '@/i18n/navigation'
-import { getTranslatedPath } from '@/helpers/helpers'
+import Link from 'next/link'
+import { usePathname } from '@/i18n/navigation'
+import { getTranslatedPath, withLocalePrefix } from '@/helpers/helpers'
 
 interface LanguageSelectorMobileProps {
   style?: any
@@ -41,8 +42,7 @@ export const LanguageSelectorMobile: React.FC<LanguageSelectorMobileProps> = ({ 
           <>
             <Link
               key={locale.code}
-              href={translatedPath}
-              locale={locale.code} 
+              href={withLocalePrefix(translatedPath, locale.code as 'fr' | 'en')}
               className={
                 `cursor-pointer font-dm-sans-36 hover:font-semibold text-lg ${headerStyle()}` +
                 (isActive ? ' !text-primary' : '')
